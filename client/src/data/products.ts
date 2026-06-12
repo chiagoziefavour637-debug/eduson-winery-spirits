@@ -180,7 +180,7 @@ export const products: Product[] = [
     description: 'Premium energy drink with powerful boost',
     benefits: ['Powerful energy', 'Premium formula', 'Fast delivery', 'Quality assured'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-black-bullet-eDf6pcCpdouQShyGHymmN5.webp',
     available: true
   },
   {
@@ -190,7 +190,7 @@ export const products: Product[] = [
     description: 'Premium energy drink with refreshing taste',
     benefits: ['Refreshing energy', 'Premium quality', 'Nationwide delivery', 'Trusted brand'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-blue-bullet-7yBG3AqgeqYKAgnQqkzUza.webp',
     available: true
   }
 ];

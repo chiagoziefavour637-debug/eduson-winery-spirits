@@ -26,7 +26,7 @@ export default function Header() {
         <Link href="/">
           <a className="flex items-center gap-3 hover:opacity-80 transition-opacity">
             <img 
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/logo-enhanced-ffhcA3Xf7BeAmUWWXc3qkp.webp" 
+              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/logo-eduson-enhanced-UrrFQMewgXq3EdJpMFLeRT.webp" 
               alt="EDUSON Logo" 
               className="h-16 w-16 drop-shadow-lg"
             />

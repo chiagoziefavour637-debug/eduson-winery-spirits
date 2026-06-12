@@ -11,9 +11,9 @@ export default function Home() {
     <div className="min-h-screen pt-20">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
-        {/* Background Image */}
+        {/* Background Image with Parallax Motion */}
         <div 
-          className="absolute inset-0 z-0"
+          className="absolute inset-0 z-0 animate-slow-zoom"
           style={{
             backgroundImage: 'url(https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/hero-banner-RU7WtyS5LoSPXW28gsH7V5.webp)',
             backgroundSize: 'cover',
@@ -27,9 +27,9 @@ export default function Home() {
         <div className="container relative z-10 text-center text-white">
           <div className="mb-8 animate-fade-in">
             <img 
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/logo-enhanced-ffhcA3Xf7BeAmUWWXc3qkp.webp" 
+              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/logo-eduson-enhanced-UrrFQMewgXq3EdJpMFLeRT.webp" 
               alt="EDUSON Logo" 
-              className="h-32 w-32 mx-auto mb-6 drop-shadow-2xl"
+              className="h-32 w-32 mx-auto mb-6 drop-shadow-2xl animate-float"
             />
             <h1 className="text-luxury text-5xl md:text-7xl font-bold mb-4">
               Premium Drinks
