@@ -46,7 +46,7 @@ export const products: Product[] = [
     description: 'Exceptional Bordeaux wine with complex flavors and elegant finish',
     benefits: ['Premium quality', 'Aged to perfection', 'Nationwide delivery', 'Authentic certification'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/wine-category-mbtiFkSaAfMXaVvy3kSdnN.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-chateau-lafite-TwBZFePAR2dqT39Xm39eB5.webp',
     available: true
   },
   {
@@ -56,7 +56,7 @@ export const products: Product[] = [
     description: 'Italian masterpiece with rich tannins and deep ruby color',
     benefits: ['Premium Italian wine', 'Full-bodied', 'Perfect for special occasions', 'Certified authentic'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/wine-category-mbtiFkSaAfMXaVvy3kSdnN.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-barolo-dFHuQW6sdBFVDucTW55TeQ.webp',
     available: true
   },
   {
@@ -66,7 +66,7 @@ export const products: Product[] = [
     description: 'Prestigious French champagne with exquisite bubbles and taste',
     benefits: ['Luxury champagne', 'Celebration worthy', 'Premium quality', 'Fast nationwide delivery'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/wine-category-mbtiFkSaAfMXaVvy3kSdnN.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-champagne-bollinger-cReGHh5PbMB7ioqZjy3Con.webp',
     available: true
   },
 
@@ -78,7 +78,7 @@ export const products: Product[] = [
     description: 'Premium single malt Scotch whiskey with smooth finish',
     benefits: ['Premium whiskey', 'Aged 18 years', 'Smooth taste', 'Luxury packaging'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/spirits-category-PuaAbikX4HMgsMYfnQUJsu.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-macallan-KaRpVbGRFWCN4rmMJuHBFH.webp',
     available: true
   },
   {
@@ -88,7 +88,7 @@ export const products: Product[] = [
     description: 'Exceptional French cognac with rich amber color',
     benefits: ['Premium cognac', 'Rich flavor profile', 'Perfect for connoisseurs', 'Authentic import'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/spirits-category-PuaAbikX4HMgsMYfnQUJsu.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-courvoisier-7dUCQPnqtLa9JFH6Pq8hrd.webp',
     available: true
   },
   {
@@ -98,7 +98,7 @@ export const products: Product[] = [
     description: 'Premium Polish vodka with crystal clear purity',
     benefits: ['Premium vodka', 'Ultra-smooth', 'Perfect for cocktails', 'Luxury brand'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/spirits-category-PuaAbikX4HMgsMYfnQUJsu.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-belvedere-c8nGe6i7ftUN3yR3UbrDha.webp',
     available: true
   },
   {
@@ -108,7 +108,7 @@ export const products: Product[] = [
     description: 'Distinctive Scottish gin with cucumber infusion',
     benefits: ['Premium gin', 'Unique flavor', 'Perfect for gin lovers', 'Artisanal quality'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/spirits-category-PuaAbikX4HMgsMYfnQUJsu.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-hendricks-5RFkGn3bZh8T7F6qf3DgXa.webp',
     available: true
   },
 
@@ -120,7 +120,7 @@ export const products: Product[] = [
     description: 'Premium soy milk rich in nutrients and protein',
     benefits: ['High protein content', 'Natural ingredients', 'Nationwide delivery', 'Affordable luxury'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-vitamilk-bcZ66xzDEXwK56Y8brTwWM.webp',
     available: true
   },
   {
@@ -130,7 +130,7 @@ export const products: Product[] = [
     description: 'Premium energy drink for active lifestyle',
     benefits: ['Energy boost', 'Premium quality', 'Fast delivery', 'Trusted brand'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-redbull-Epr4wHLQR83F5muaXkf9sd.webp',
     available: true
   },
   {
@@ -140,7 +140,7 @@ export const products: Product[] = [
     description: 'Premium bottled water from French Alps',
     benefits: ['Pure mineral water', 'Premium source', 'Healthy hydration', 'Eco-friendly packaging'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-evian-XTcjn4LaReTdbh2tfciTvT.webp',
     available: true
   },
   {
@@ -150,7 +150,7 @@ export const products: Product[] = [
     description: 'Premium soft drink with natural flavors',
     benefits: ['Refreshing taste', 'Premium quality', 'Natural ingredients', 'Available nationwide'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-oishi-GbvUAziEpir2MSZPvtzz7M.webp',
     available: true
   },
   {
@@ -160,7 +160,7 @@ export const products: Product[] = [
     description: 'Premium yogurt drink with probiotics',
     benefits: ['Probiotic rich', 'Healthy choice', 'Delicious taste', 'Premium quality'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-yogurt-eCsVzchG7dB2AFrgcEaSUY.webp',
     available: true
   },
   {
@@ -170,7 +170,7 @@ export const products: Product[] = [
     description: 'Premium fitness energy drink with metabolism support',
     benefits: ['Metabolism boost', 'Fitness drink', 'Premium quality', 'Trusted by athletes'],
     price: 'Contact for pricing',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/beverages-category-WiZ7jWzdc7Cde6d8bMSJg8.webp',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/product-celsius-7WSYecAcREaBkEoVmNKxwK.webp',
     available: true
   },
   {

@@ -27,9 +27,9 @@ export default function Home() {
         <div className="container relative z-10 text-center text-white">
           <div className="mb-8 animate-fade-in">
             <img 
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/eduson-logo-494gndt5BeASdFbHwSwh6G.webp" 
+              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/logo-enhanced-ffhcA3Xf7BeAmUWWXc3qkp.webp" 
               alt="EDUSON Logo" 
-              className="h-24 w-24 mx-auto mb-6"
+              className="h-32 w-32 mx-auto mb-6 drop-shadow-2xl"
             />
             <h1 className="text-luxury text-5xl md:text-7xl font-bold mb-4">
               Premium Drinks
@@ -145,7 +145,7 @@ export default function Home() {
             Discover our curated selection of premium wines, rare spirits, and exceptional beverages
           </p>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12 auto-rows-max">
             {featuredProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}

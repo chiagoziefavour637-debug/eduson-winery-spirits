@@ -17,9 +17,9 @@ export default function ProductCard({ product }: ProductCardProps) {
   };
 
   return (
-    <div className="group bg-card rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+    <div className="group bg-card rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 h-full flex flex-col">
       {/* Product Image */}
-      <div className="relative overflow-hidden h-64 bg-muted">
+      <div className="relative overflow-hidden h-72 bg-muted flex-shrink-0">
         <img 
           src={product.image} 
           alt={product.name}
@@ -29,7 +29,7 @@ export default function ProductCard({ product }: ProductCardProps) {
       </div>
 
       {/* Product Info */}
-      <div className="p-4">
+      <div className="p-4 flex-1 flex flex-col">
         <h3 className="text-luxury text-lg font-bold text-foreground mb-2 line-clamp-2">
           {product.name}
         </h3>
@@ -51,7 +51,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         </div>
 
         {/* Price and Action */}
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-2 mt-auto">
           <div>
             <p className="text-xs text-muted-foreground">Price</p>
             <p className="text-sm font-bold text-foreground">{product.price}</p>
