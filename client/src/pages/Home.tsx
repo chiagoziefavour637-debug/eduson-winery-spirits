@@ -29,7 +29,7 @@ export default function Home() {
             <img 
               src="https://d2xsxph8kpxj0f.cloudfront.net/310519663754008716/8cCMjhMaZHE9sq8ZbF89L5/logo-eduson-enhanced-UrrFQMewgXq3EdJpMFLeRT.webp" 
               alt="EDUSON Logo" 
-              className="h-32 w-32 mx-auto mb-6 drop-shadow-2xl animate-float"
+              className="h-32 w-32 mx-auto mb-6 drop-shadow-2xl"
             />
             <h1 className="text-luxury text-5xl md:text-7xl font-bold mb-4">
               Premium Drinks
