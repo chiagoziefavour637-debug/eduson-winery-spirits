@@ -19,7 +19,7 @@ function Router() {
     <>
       <Header />
       <Switch>
-        <Route path={"\\"} component={Home} />
+        <Route path={"/"} component={Home} />
         <Route path={"/shop"} component={Shop} />
         <Route path={"/about"} component={About} />
         <Route path={"/how-to-order"} component={HowToOrder} />
